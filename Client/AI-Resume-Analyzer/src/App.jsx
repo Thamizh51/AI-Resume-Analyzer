@@ -43,7 +43,7 @@ function HomePage() {
     try {
       setLoading(true);
 
-      const response = await fetch("http://localhost:3000/upload", {
+      const response = await fetch("https://ai-resume-analyzer-0zbp.onrender.com/upload", {
         method: "POST",
         body: formData,
       });
