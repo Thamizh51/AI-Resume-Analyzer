@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "vite": "^8.0.9",
+    "framer-motion": "^12.38.0"
+  }
+}
